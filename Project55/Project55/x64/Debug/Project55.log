@@ -1,0 +1,5 @@
+﻿  IntList.cpp
+C:\Users\user\source\repos\Project55\Project55\IntList.cpp(36,13): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+  main.cpp
+  Создание кода...
+  Project55.vcxproj -> C:\Users\user\source\repos\Project55\x64\Debug\Project55.exe
